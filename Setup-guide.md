@@ -1,4 +1,4 @@
-Follow these steps in order for a new setup. If you already use a `google_assistant:` block in Home Assistant, use the [v1.0.5 YAML migration steps](Manage-and-troubleshoot#migrate-an-existing-yaml-setup) to keep your existing Google project, fulfillment URL, account link, and exposure rules.
+Follow these steps to set up **Google Home v1.0.6**. If you already use a `google_assistant:` block in Home Assistant, follow the [YAML migration steps](Manage-and-troubleshoot#migrate-an-existing-yaml-setup) to keep your existing Google project, fulfillment URL, account link, and exposure rules.
 
 ## 1. Check your Home Assistant address
 
@@ -21,8 +21,8 @@ Follow these steps in order for a new setup. If you already use a `google_assist
 
 ## 4. Install and start the Home Assistant integration
 
-1. Open the integration's Marketplace listing. Connect GitHub if prompted, add the repository, then select **Install**. Follow any restart prompt. [Open in Home Assistant Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=jtenniswood&repository=google-home&category=integration)
-2. If setup is closed after installation, use the setup link to open this integration in Home Assistant. [Open Google Home setup](https://my.home-assistant.io/redirect/config_flow_start/?domain=google_home_bridge)
+1. Open the **Google Home** Marketplace listing. Connect GitHub if prompted, add the repository, then select **Install**. Use **v1.0.6** or later and follow any restart prompt. [Open Google Home in the Home Assistant Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=jtenniswood&repository=google-home&category=integration)
+2. If the wizard is closed after installation, use the direct setup link. [Open Google Home setup](https://my.home-assistant.io/redirect/config_flow_start/?domain=google_home_bridge)
 3. Enter the Google Cloud project ID and public HTTPS address from steps 1 and 2.
 4. Choose **Paste service account JSON**, then paste the complete JSON file downloaded in step 3. Home Assistant stores the key in a private local file. If you already keep the key in `secrets.yaml`, choose **Use an existing secrets.yaml key** and enter its name. [Credential storage and rotation](Manage-and-troubleshoot#manage-your-service-account-key)
 
@@ -63,7 +63,7 @@ Keep optional **App Flip** and **Local fulfillment** off for this cloud setup. S
 
 ## 8. Confirm it works
 
-1. In Home Assistant, go to **Settings → Devices & services**, open the integration you just set up, and select its device.
+1. In Home Assistant, go to **Settings → Devices & services**, open the **Google Home** integration you just set up, and select its device.
 2. Look for **Connection status → Linked** and a timestamp under **Last Google device sync**.
 3. Try turning on the lamp or switch you shared from the Google Home app, or say “Hey Google, turn on” followed by its name.
 4. After sharing or hiding more devices, press **Sync devices** on the bridge device page. The sync timestamp advances when Home Assistant answers Google's device-list request. [Manage devices and troubleshoot](Manage-and-troubleshoot)
